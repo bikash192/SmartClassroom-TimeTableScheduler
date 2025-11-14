@@ -301,7 +301,7 @@ export default function Dashboard() {
                   View Timetables
                 </Button>
               </Link>
-              <Link to="/timetables/generate">
+              <Link to="/timetables">
                 <Button
                   variant="outline"
                   className="border-slate-600/50 bg-slate-800/30 backdrop-blur-sm hover:bg-slate-700/40 text-slate-200 hover:border-slate-500/50 shadow-md hover:shadow-lg transition-all duration-300 px-6 py-3"
