@@ -1,7 +1,3 @@
-
-// controllers/schedulerController.js
-// Full algorithmic controller using CP + GA + Tabu Search for MERN Stack
-
 const mongoose = require("mongoose");
 const ClassModel = require("../models/Faculty");
 const TeacherModel = require("../models/Faculty");
